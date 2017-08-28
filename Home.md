@@ -9,6 +9,9 @@
 joint_state_controller
 transmission
 jointPositionController
-は必要だ
+は必要だ　
 
 http://wiki.ros.org/urdf/Tutorials/Using%20a%20URDF%20in%20Gazebo
+
+…けっきょくコントローラを作るにはコントローラのコンフィグyamlが要り, そのためには標準diffドライブに適応するためのジョイント設定がいる
+これが終わるまではやるけれど, 終わったらxacroに切り替える
