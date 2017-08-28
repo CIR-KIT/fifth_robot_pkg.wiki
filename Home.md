@@ -9,6 +9,7 @@
 joint_state_controller
 transmission
 jointPositionController
+Controller Spawner
 は必要だ　
 
 http://wiki.ros.org/urdf/Tutorials/Using%20a%20URDF%20in%20Gazebo
