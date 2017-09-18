@@ -14,3 +14,5 @@
 
 `controller_manager` について `fifth_robot` ns に `joint_state_controller` および `diff_drive_controller` をロードし
 `robot_state_publisher` が `fifth_robot` ns の poseだの何だのを管理.
+
+おまけで `rqt_steering` つき.
