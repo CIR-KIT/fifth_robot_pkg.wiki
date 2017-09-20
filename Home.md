@@ -8,6 +8,8 @@
 
 詳細には,
 
+`fifth_robot_gazebo.launch` のみから実行.
+
 `robot_description` について ファイル `fifth_robot.urdf` より `xacro` 経由で読み込んで param `robot_description` へアップ
 `urdf_spawner` について param `robot_description` より urdf を読み込んで fifth_robot の urdf を gazeboへ召喚
 
