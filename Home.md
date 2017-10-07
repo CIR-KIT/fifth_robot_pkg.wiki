@@ -17,3 +17,8 @@
 `robot_state_publisher` が `fifth_robot` ns の poseだの何だのを管理.
 
 おまけで `rqt_steering` つき.
+
+
+## Static TF Publisher
+
+Fixed Frame [map] does not exist とか言われるので構築中. どうしよう
